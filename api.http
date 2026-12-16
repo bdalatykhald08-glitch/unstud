@@ -1,0 +1,16 @@
+GET http://127.0.0.1:8000/students/
+
+
+###
+GET http://127.0.0.1:8000/teachers/
+
+###
+GET http://127.0.0.1:8000/subjects/
+
+###
+GET http://127.0.0.1:8000/tasks/
+
+###
+POST  http://127.0.0.1:8000/tasks/
+
+
